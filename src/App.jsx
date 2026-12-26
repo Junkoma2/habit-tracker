@@ -707,7 +707,7 @@ export default function App() {
       {modal?.type === 'importConfirm' && (
         <ConfirmModal
           title="バックアップから復元"
-          message={`バックアップファイルを選択してください。\n\n⚠ 現在のデータはすべて上書きされます。\nこの操作は取り消せません。`}
+          message={`バックアップファイルを選択してください。\n\n現在のデータはすべて上書きされます。\nこの操作は取り消せません。`}
           confirmLabel="ファイルを選択"
           danger={true}
           onConfirm={() => { closeModal(); handleImportClick() }}
@@ -728,7 +728,7 @@ export default function App() {
         return (
           <ConfirmModal
             title="インポートの確認"
-            message={`「${modal.filename}」をインポートします。\n\n習慣: ${modal.data.habits.length}件\n記録日数: ${recordDates.length}日\n期間: ${rangeText}${colorText}${skippedText}\n\n⚠ 現在のデータはすべて上書きされます。\nこの操作は取り消せません。`}
+            message={`「${modal.filename}」をインポートします。\n\n習慣: ${modal.data.habits.length}件\n記録日数: ${recordDates.length}日\n期間: ${rangeText}${colorText}${skippedText}\n\n現在のデータはすべて上書きされます。\nこの操作は取り消せません。`}
             confirmLabel="インポート"
             danger={true}
             onConfirm={handleImportConfirm}
@@ -786,7 +786,7 @@ export default function App() {
       {modal?.type === 'deleteConfirm' && (
         <ConfirmModal
           title="習慣を完全に削除"
-          message={`「${modal.habitName}」を完全に削除しますか？\n\n⚠ 過去の記録もすべて消えます\n✗ この操作は取り消せません`}
+          message={`「${modal.habitName}」を完全に削除しますか？\n\n過去の記録もすべて消えます\nこの操作は取り消せません`}
           confirmLabel="完全に削除"
           onConfirm={() => {
             const habitId = modal.habitId
