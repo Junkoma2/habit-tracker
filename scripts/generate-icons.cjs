@@ -1,7 +1,7 @@
 const { Jimp } = require('jimp')
 const path = require('path')
 
-const SRC = 'C:/Users/sharo/MyFiles/Project/APP/habit-tracker/アイコン候補.png'
+const SRC = path.resolve(__dirname, '../アイコン候補.png')
 const OUT = path.resolve(__dirname, '../public')
 
 // インディゴ背景色 (#6366F1)
