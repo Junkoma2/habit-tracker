@@ -73,13 +73,20 @@ export default [
     files: ['vite.config.js', 'scripts/**/*.cjs'],
     languageOptions: {
       globals: {
-        __dirname: 'readonly',
         console: 'readonly',
         process: 'readonly',
       },
     },
     rules: {
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+    },
+  },
+  {
+    files: ['scripts/**/*.cjs'],
+    languageOptions: {
+      globals: {
+        __dirname: 'readonly',
+      },
     },
   },
 ]

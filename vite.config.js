@@ -8,7 +8,7 @@ function injectSwVersion(version) {
   return {
     name: 'inject-sw-version',
     closeBundle() {
-      const swPath = resolve(__dirname, 'dist/sw.js')
+      const swPath = resolve(import.meta.dirname, 'dist/sw.js')
       const content = readFileSync(swPath, 'utf-8')
       writeFileSync(swPath, content.replace('__APP_VERSION__', version))
     },
