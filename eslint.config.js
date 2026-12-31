@@ -70,7 +70,7 @@ export default [
     },
   },
   {
-    files: ['vite.config.js', 'scripts/**/*.cjs'],
+    files: ['vite.config.js'],
     languageOptions: {
       globals: {
         console: 'readonly',
@@ -79,14 +79,6 @@ export default [
     },
     rules: {
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
-    },
-  },
-  {
-    files: ['scripts/**/*.cjs'],
-    languageOptions: {
-      globals: {
-        __dirname: 'readonly',
-      },
     },
   },
 ]
